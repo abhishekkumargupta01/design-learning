@@ -1,3 +1,4 @@
+import { Menu } from "lucide-react";
 import React from "react";
 
 function Navbar() {
@@ -7,7 +8,7 @@ function Navbar() {
         <h3>DVSY</h3>
       </div>
 
-      <div className="flex px-5 py-3">
+      <div className="sm:flex px-5 py-3 hidden ">
         <ul className="flex gap-7 px-5">
           <li className=" rounded-[5px]  bg-zinc-800 text-white text-sm font-semibold  px-2 py-2   border border-white/20">
             DESIGNERS
@@ -27,6 +28,8 @@ function Navbar() {
           <button className=" rounded-[5px] px-2 py-2 bg-red-500">GET IN TOUCH</button>
         </ul>
       </div>
+
+      <Menu className="md:hidden"/>
     </div>
   );
 }

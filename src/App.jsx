@@ -7,11 +7,10 @@ import Footer from "./components/Footer";
 export const App = () => {
   return (
     <div>
-      <Navbar />
-      <Section />
-      <Card />
-      <Banner />
-      <Footer />
+    <Navbar />
+    <Section />
+    <Card />
+    <Banner />
     </div>
   );
 };
